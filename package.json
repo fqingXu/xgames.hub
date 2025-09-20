@@ -1,0 +1,10 @@
+{
+    "name": "com.xgames.hub",
+    "displayName": "XGames Hub",
+    "version": "1.0.0",
+    "unity": "2022.3",
+    "description": "It is used for quickly managing various feature packs and version updates of xgames",
+    "keywords": [
+        "xgames"
+    ]
+}
